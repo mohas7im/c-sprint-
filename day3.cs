@@ -3,8 +3,8 @@
 
 //class BankAccount
 //{
-//    private static int _nextId = 1;
-//    private static decimal _interestRate;
+//    private static int nextId = 1;
+//    private static decimal interestRate;
 //    public static List<BankAccount> AllAccounts { get; } = new List<BankAccount>();
 //    public int AccountId { get; }
 //    public string Owner { get; set; }
@@ -12,7 +12,7 @@
 
 //    public BankAccount(string owner, decimal initial)
 //    {
-//        AccountId = _nextId++;
+//        AccountId = nextId++;
 //        Owner = owner;
 //        Balance = initial;
 
@@ -34,14 +34,16 @@
 //    }
 //    public void ApplyInterest()
 //    {
-//        Balance += Balance * (_interestRate / 100);
+//        Balance += Balance * (interestRate / 100);
 //    }
-//    public static void ApplyInterestToAllAccounts(){
-//        foreach (var acc in AllAccounts ){
+//    public static void ApplyInterestToAllAccounts()
+//    {
+//        foreach (var acc in AllAccounts)
+//        {
 
 //            acc.ApplyInterest();
 //        }
-//        }
+//    }
 
 //    public bool Withdraw(decimal amt)
 //    {
@@ -52,12 +54,12 @@
 //        return true;
 //    }
 
-//    public bool Transfer (BankAccount target, decimal amount)
+//    public bool Transfer(BankAccount target, decimal amount)
 //    {
 //        if (amount <= 0)
 //        {
 //            Console.WriteLine("Transfer amount must be positive.");
-//                return false;
+//            return false;
 //        }
 //        if (amount > Balance)
 //        {
@@ -71,10 +73,11 @@
 //        Console.WriteLine($"Transferred {amount:C2} from {Owner} to {target.Owner}.");
 //        return true;
 //    }
-//    public static void PrintAllAccounts() {
+//    public static void PrintAllAccounts()
+//    {
 //        Console.WriteLine("All Bank Accounts:");
 
-//        foreach(var acc in AllAccounts)
+//        foreach (var acc in AllAccounts)
 //        {
 //            Console.WriteLine($"ID:{acc.AccountId}, Owner:{acc.Owner}, Balance:{acc.Balance:C}");
 //        }
@@ -87,7 +90,7 @@
 //    {
 //        BankAccount acc1 = new BankAccount("John", 1000);
 //        BankAccount acc2 = new BankAccount("Alice", 2000);
-//        BankAccount acc3 = new BankAccount("Samual",5000);
+//        BankAccount acc3 = new BankAccount("Samual", 5000);
 
 //        acc1.Deposit(500);
 //        acc2.Withdraw(200);
@@ -104,10 +107,10 @@
 //        string name = Console.ReadLine();
 
 //        Console.WriteLine("enter amount.");
-//        int initial_balance =int.Parse(Console.ReadLine());
+//        int initial_balance = int.Parse(Console.ReadLine());
 
 //        BankAccount acc = new BankAccount(name, initial_balance);
-      
+
 //        BankAccount.SetInterestRate(5);
 //        BankAccount.ApplyInterestToAllAccounts();
 //        BankAccount.PrintAllAccounts();
